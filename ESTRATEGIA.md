@@ -30,7 +30,7 @@ Página: `lp/index.html` (HTML estático, sem dependências além do Google Font
 
 Toda a copy está no `index.html`. Foi escrita só com as informações do briefing: sem números, prazos, preços, depoimentos ou garantias.
 
-- **CTA (todos os botões):** "Quero orientação jurídica"
+- **CTA (todos os botões):** "Quero orientação"
 - **Fechamento:** "Seu nome é a sua digital no mercado."
 
 ## 4. Visual e hierarquia
@@ -77,7 +77,7 @@ Direção visual baseada na referência enviada: hero em card arredondado com c�
 - Sem depoimentos, números de clientes ou ostentação.
 
 **Pontos para o advogado responsável decidir**
-- **Quantidade de botões:** são 16 botões "Quero orientação jurídica" (um em cada card do carrossel). O texto do botão é informativo, mas a repetição pode ser lida como insistência na captação. A opção mais conservadora é tirar o botão dos cards e manter os principais.
+- **Quantidade de botões:** são 16 botões "Quero orientação" (um em cada card do carrossel). O texto do botão é informativo, mas a repetição pode ser lida como insistência na captação. A opção mais conservadora é tirar o botão dos cards e manter os principais.
 - **Nome "Instamarcas":** confirmar como a marca se relaciona com o escritório inscrito na OAB, já que sociedades de advogados têm regras próprias sobre a razão social.
 - **Anúncios pagos:** o impulsionamento é permitido para conteúdo informativo. Os anúncios que levam a esta página devem seguir o mesmo tom.
 
