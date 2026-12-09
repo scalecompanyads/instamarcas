@@ -6,8 +6,8 @@ Página: `lp/index.html` (HTML estático, sem dependências além do Google Font
 ## 1. Estratégia e promessa central
 
 - **Message match com o anúncio:** o H1 repete a pergunta do anúncio ("Como registrar sua marca e proteger o nome do seu negócio?"). Quem clicou encontra exatamente a dúvida que tinha.
-- **Promessa:** orientação jurídica especializada para registrar a marca no INPI, com análise inicial do caso e atendimento online para todo o Brasil.
-- **Alavanca:** o risco de perder o nome (conflitos, notificações, impedimento de uso), seguido da solução em 4 etapas claras.
+- **Promessa:** orientação jurídica para registrar a marca no INPI, com análise inicial do caso e atendimento online para todo o Brasil.
+- **Alavanca:** informar por que registrar (o direito de uso exclusivo vem do registro no INPI), em tom informativo, seguido do processo em 4 etapas claras.
 - **Conversão:** um único caminho, o WhatsApp, com o mesmo CTA em todos os botões.
 - **Conceito visual:** a digital do logo vira metáfora: "seu nome é a sua digital no mercado".
 
@@ -17,11 +17,11 @@ Página: `lp/index.html` (HTML estático, sem dependências além do Google Font
 |---|---|---|
 | 0 | Header fixo (logo + CTA) | CTA sempre visível no desktop |
 | 1 | Hero | H1 do anúncio, para quem é, CTA, 3 entregas |
-| 2 | Risco (fundo escuro) | O que acontece se não registrar |
+| 2 | Por que registrar | O que a lei garante com o registro |
 | 3 | Como funciona | 4 etapas: orientação, viabilidade, protocolo no INPI, acompanhamento |
 | 4 | Para quem é | MEI, microempresa, autônomo/pessoa física |
-| 5 | Diferenciais | Os 4 diferenciais do briefing |
-| 6 | FAQ | Objeções reais: necessidade, complexidade, medo de perder o nome, abrangência, próximo passo |
+| 5 | Para quem é + Como atendemos | Carrossel com públicos e forma de atendimento |
+| 6 | FAQ | Objeções reais: necessidade, complexidade, quem já usa o nome, abrangência, próximo passo |
 | 7 | CTA final | Fechamento com o conceito da digital |
 | 8 | Rodapé | Logo e dados legais (pendentes) |
 | — | Botão flutuante de WhatsApp | Em todas as rolagens |
@@ -56,11 +56,30 @@ Direção visual baseada na referência enviada: hero em card arredondado com c�
 **Pendências (o cliente precisa enviar ou validar)**
 1. **Domínio e hospedagem:** o briefing diz "Não". Falta definir onde a página será publicada.
 2. **Tag Manager:** instalado (`GTM-MZPW343J`). Falta criar no GTM o acionador do evento personalizado `clique_whatsapp` e as tags de conversão (GA4 / Google Ads / Meta).
-3. **Rodapé legal:** razão social, CNPJ, número de OAB do responsável e link de Política de Privacidade. Há um comentário no HTML marcando o lugar.
-4. **Prova social:** o briefing não traz depoimentos, número de marcas registradas nem tempo de atuação. Se houver dados reais, há espaço entre as seções "Diferenciais" e "FAQ".
-5. **Foto ou equipe:** nenhuma imagem de pessoas foi enviada. A página usa só a identidade visual.
-6. **Revisão de conformidade:** como é publicidade de serviço jurídico, vale o escritório revisar a copy com base nas regras da OAB (Provimento 205/2021). A copy evita promessa de resultado de propósito.
-7. **Valores:** o ticket não foi informado, e a página não fala em preço.
+3. **Rodapé legal (obrigatório antes de publicar):** nome do advogado responsável ou da sociedade de advogados e número de inscrição na OAB (Código de Ética, art. 44), além de CNPJ e link de Política de Privacidade (LGPD). Há um comentário no HTML marcando o lugar.
+4. **Prova social:** o briefing não traz depoimentos, número de marcas registradas nem tempo de atuação. Pelo Provimento 205/2021, depoimentos de clientes e números de casos usados para atrair clientela também devem ser evitados, então a página segue sem prova social.
+5. **Foto ou equipe:** nenhuma foto da equipe foi enviada. O carrossel usa fotos ilustrativas de banco de imagens, sem apresentar ninguém como cliente.
+6. **Validação jurídica final:** a revisão abaixo foi feita com base nas regras da OAB, mas quem assina a publicidade é o advogado responsável, que deve validar o texto final.
+7. **Valores:** a página não fala em preço, gratuidade nem desconto (vedado pelo Provimento 205/2021, art. 3º, I).
+
+## Conformidade com a OAB (Provimento 205/2021 e Código de Ética)
+
+**Ajustes feitos na copy**
+- Removido "especializada", "especialista" e "Atendimento especializado": anunciar especialidade exige título ou notória especialização.
+- O selo "Diferencial" virou "Como atendemos", e a frase comparativa "não em tudo ao mesmo tempo" saiu: o provimento veda expressões de autoengrandecimento e comparação.
+- A seção "O risco de deixar para depois" virou "Por que registrar", com tom informativo. Saíram apelos ao medo como "Tenho medo de perder o nome" e "Correr o risco de ter que parar".
+- A frase sobre exclusividade agora segue o texto da lei: o direito de uso exclusivo é adquirido pelo registro no INPI (Lei 9.279/96, art. 129).
+- "Fale com um especialista" saiu do CTA final.
+
+**O que já estava em conformidade**
+- Sem promessa de resultado (o texto fala em "desfecho administrativo", não em "aprovação garantida").
+- Sem preço, gratuidade ou desconto.
+- Sem depoimentos, números de clientes ou ostentação.
+
+**Pontos para o advogado responsável decidir**
+- **Quantidade de botões:** são 16 botões "Quero orientação jurídica" (um em cada card do carrossel). O texto do botão é informativo, mas a repetição pode ser lida como insistência na captação. A opção mais conservadora é tirar o botão dos cards e manter os principais.
+- **Nome "Instamarcas":** confirmar como a marca se relaciona com o escritório inscrito na OAB, já que sociedades de advogados têm regras próprias sobre a razão social.
+- **Anúncios pagos:** o impulsionamento é permitido para conteúdo informativo. Os anúncios que levam a esta página devem seguir o mesmo tom.
 
 ## Imagens do carrossel ("Para quem é")
 
