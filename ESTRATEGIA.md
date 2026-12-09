@@ -5,7 +5,7 @@ Página: `lp/index.html` (HTML estático, sem dependências além do Google Font
 
 ## 1. Estratégia e promessa central
 
-- **Message match com o anúncio:** o H1 repete a pergunta do anúncio ("Como registrar sua marca e proteger o nome do seu negócio?"). Quem clicou encontra exatamente a dúvida que tinha.
+- **H1:** "O nome do seu negócio já é seu de verdade?". Uma pergunta direta que faz o visitante checar a própria situação. O subtítulo traz os termos do anúncio (registro de marca no INPI), mantendo o message match. A pergunta original do anúncio segue no `og:title`.
 - **Promessa:** orientação jurídica para registrar a marca no INPI, com análise inicial do caso e atendimento online para todo o Brasil.
 - **Alavanca:** informar por que registrar (o direito de uso exclusivo vem do registro no INPI), em tom informativo, seguido do processo em 4 etapas claras.
 - **Conversão:** um único caminho, o WhatsApp, com o mesmo CTA em todos os botões.
