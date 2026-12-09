@@ -50,12 +50,12 @@ Direção visual baseada na referência enviada: hero em card arredondado com c�
 
 **Implementado**
 - Link do WhatsApp definido em um único lugar (`WA_URL` no script) e aplicado a todos os botões.
-- Cada clique envia o evento `clique_whatsapp` ao `dataLayer`, com a posição do botão (`header`, `hero`, `risco`, `como-funciona`, `card-<público>`, `final` ou `flutuante`). Funciona assim que o GTM for instalado.
+- Cada clique envia o evento `clique_whatsapp` ao `dataLayer`, com a posição do botão (`header`, `hero`, `risco`, `como-funciona`, `card-<público>`, `final` ou `flutuante`). Use a variável `cta_posicao` no GTM para separar por botão.
 - Favicon e ícone para iPhone gerados a partir do logo.
 
 **Pendências (o cliente precisa enviar ou validar)**
 1. **Domínio e hospedagem:** o briefing diz "Não". Falta definir onde a página será publicada.
-2. **Tag Manager:** não solicitado. Sem ele, não há como medir as conversões do anúncio. Recomendo confirmar com o cliente.
+2. **Tag Manager:** instalado (`GTM-MZPW343J`). Falta criar no GTM o acionador do evento personalizado `clique_whatsapp` e as tags de conversão (GA4 / Google Ads / Meta).
 3. **Rodapé legal:** razão social, CNPJ, número de OAB do responsável e link de Política de Privacidade. Há um comentário no HTML marcando o lugar.
 4. **Prova social:** o briefing não traz depoimentos, número de marcas registradas nem tempo de atuação. Se houver dados reais, há espaço entre as seções "Diferenciais" e "FAQ".
 5. **Foto ou equipe:** nenhuma imagem de pessoas foi enviada. A página usa só a identidade visual.
