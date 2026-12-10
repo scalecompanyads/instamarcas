@@ -6,7 +6,7 @@ Página: `lp/index.html` (HTML estático, sem dependências além do Google Font
 ## 1. Estratégia e promessa central
 
 - **H1:** "Proteja o nome do seu negócio com o registro da sua marca." Afirmação direta, sem promessa de resultado. O subtítulo traz os termos do anúncio (registro de marca no INPI), mantendo o message match. A pergunta original do anúncio segue no `og:title`.
-- **Promessa:** orientação jurídica para registrar a marca no INPI, com análise inicial do caso e atendimento online para todo o Brasil.
+- **Promessa:** orientação especializada em registro de marcas no INPI, com análise de viabilidade da marca e atendimento online para todo o Brasil.
 - **Alavanca:** informar por que registrar (o direito de uso exclusivo vem do registro no INPI), em tom informativo, seguido do processo em 4 etapas claras.
 - **Conversão:** um único caminho, o WhatsApp, com o mesmo CTA em todos os botões.
 - **Conceito visual:** a digital do logo vira metáfora: "seu nome é a sua digital no mercado".
@@ -65,7 +65,7 @@ Direção visual baseada na referência enviada: hero em card arredondado com c�
 ## Conformidade com a OAB (Provimento 205/2021 e Código de Ética)
 
 **Ajustes feitos na copy**
-- Removido "especializada", "especialista" e "Atendimento especializado": anunciar especialidade exige título ou notória especialização.
+- Removido "especialista" e "Atendimento especializado". **Atualização (10/12, pedido do Jeferson):** toda palavra que remete a "jurídica" saiu da página, e voltou a expressão "orientação especializada em registro de marcas". Se a publicidade for de um escritório de advocacia, o advogado responsável deve validar o uso de "especializada", já que a OAB exige título ou notória especialização para anunciar especialidade.
 - O selo "Diferencial" virou "Como atendemos", e a frase comparativa "não em tudo ao mesmo tempo" saiu: o provimento veda expressões de autoengrandecimento e comparação.
 - A seção "O risco de deixar para depois" virou "Por que registrar", com tom informativo. Saíram apelos ao medo como "Tenho medo de perder o nome" e "Correr o risco de ter que parar".
 - A frase sobre exclusividade agora segue o texto da lei: o direito de uso exclusivo é adquirido pelo registro no INPI (Lei 9.279/96, art. 129).
